@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-06 19:18:40",
+  "previous_snapshot": "widget-snapshot-20261206-102742.json",
+  "current_snapshot": "widget-snapshot-20261206-191840.json",
+  "legend": "0=Tentative, 1=Confirmed, 2=Appointment",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": []
+}
